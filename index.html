@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>متجر زينب للملابس</title>
+ 
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f5f5;
+    }
+    header {
+      background-color: #222;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #444;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      margin: 10px 15px;
+      text-decoration: none;
+      font-size: 18px;
+    }
+    .hero {
+      background-image: url('https://images.unsplash.com/photo-1541099649105-f69ad21f3246');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+    .product {
+      background-color: white;
+      padding: 15px;
+      text-align: center;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .product img {
+      max-width: 100%;
+      border-radius: 5px;
+    }
+    .product h3 {
+      margin: 10px 0 5px;
+    }
+    .product p {
+      color: #888;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #222;
+      color: white;
+    }
+
+    /* زر اكتشف المزيد */
+    .more-button {
+      display: inline-block;
+      margin-top: 15px;
+      background-color: #ff4081;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+    .more-button:hover {
+      background-color: #e73370;
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        align-items: center;
+      }
+      nav a {
+        font-size: 16px;
+        margin: 8px;
+      }
+      .hero h1 {
+        font-size: 32px;
+      }
+    }
+    
+  </style>
+</head>
+<body>
+  <header>
+    <h1>متجر زينب للملابس</h1>
+  </header>
+
+  <nav>
+    <a href="./index.html">الرئيسية</a>
+    <a href="./products.html">منتجاتنا</a>
+    <a href="./about.html">من نحن</a>
+    <a href="./contact.html">تواصل معنا</a>
+  </nav>
+
+  <section class="hero">
+    <h1>موضة تناسبك</h1>
+    <p>أفضل الملابس بأحدث التصاميم وبأرخص الأسعار</p>
+  </section>
+
+  <section class="products">
+    <div class="product">
+      <img src="./img/pexels-enginakyurt-3687550.jpg" alt="فستان صيفي">
+      <h3>فستان صيفي</h3>
+      <p>150 جنيه</p>
+    </div>
+    <div class="product">
+      <img src="./img/pexels-david-bartus-43782-297933.jpg" alt="قميص رجالي">
+      <h3>قميص رجالي</h3>
+      <p>120 جنيه</p>
+    </div>
+    <div class="product">
+      <img src="./img/pexels-kowalievska-1148957.jpg" alt="بلوزة أنيقة">
+      <h3>بلوزة أنيقة</h3>
+      <p>95 جنيه</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 متجر زينب للملابس. جميع الحقوق محفوظة.
+    <br><br>
+    <a class="more-button" href="./products.html">اكتشف المزيد</a>
+  </footer>
+</body>
+</html>
